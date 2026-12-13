@@ -1,8 +1,8 @@
 # It Was Already Open
 
 [![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
-[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rank/berkahmuse/makefun-cat1213-bm.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
-[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/reward/berkahmuse/makefun-cat1213-bm.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/berkahmuse/makefun-cat1213-bm/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/leaderboard)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/berkahmuse/makefun-cat1213-bm/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
 Entry for the make.fun bounty
 [One Image: The Cat Is Innocent](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c).
